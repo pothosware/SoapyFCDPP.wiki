@@ -1,10 +1,10 @@
 ==========================================
-Soapy SDR plugin for Funcube Dongle Pro+
+Soapy SDR plugin for Funcube Dongle Pro & Pro+
 ==========================================
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapyFCDPP/images/soapy_sdr_fcdpp_logo.png
 
-The Soapy Funcube Dongle Pro+ project provides a plugin module to use the `Funcube Dongle Pro+`_ device within the SoapySDR API and software that supports SoapySDR.
+The Soapy Funcube Dongle Pro+ project provides a plugin module to use the `Funcube Dongle Pro & Pro+`_ devices within the SoapySDR API and software that supports SoapySDR.
 
 .. _`Funcube Dongle Pro+`: http://www.funcubedongle.com/
 
